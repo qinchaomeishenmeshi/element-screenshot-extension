@@ -1,0 +1,59 @@
+<!--
+ * @Author: qinzhaoxuan 
+ * @Date: 2025-11-14 15:00:00
+ * @LastEditors: qinzhaoxuan
+ * @LastEditTime: 2025-11-14 15:00:00
+ * @Description: 扩展配置页面 - 多选择器管理
+ * @FilePath: /element-screenshot-extension/options.html
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>扩展配置</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        max-width: 680px;
+        margin: 20px auto;
+        padding: 12px;
+      }
+      h2 {
+        margin: 0 0 12px;
+      }
+      .item {
+        display: grid;
+        grid-template-columns: 1fr 2fr auto;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 8px;
+      }
+      .item input[type='text'] {
+        width: 100%;
+        padding: 6px;
+        box-sizing: border-box;
+      }
+      .item button {
+        padding: 6px 10px;
+      }
+      #addBtn {
+        margin-top: 12px;
+        padding: 8px 12px;
+      }
+      #hint {
+        margin-top: 12px;
+        color: #555;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>扩展配置</h2>
+    <p>管理截图用的 CSS 选择器列表，自动保存到浏览器本地。</p>
+    <div id="selectorsList"></div>
+    <button id="addBtn">添加新选择器</button>
+    <div id="hint">更改会自动保存；删除项不可撤销。</div>
+
+    <script src="options.js"></script>
+  </body>
+  </html>

@@ -2,7 +2,7 @@
  * @Author: qinzhaoxuan 
  * @Date: 2025-11-14 14:00:00
  * @LastEditors: qinzhaoxuan
- * @LastEditTime: 2025-11-14 14:00:28
+ * @LastEditTime: 2025-11-14 14:51:01
  * @Description: file content
  * @FilePath: /element-screenshot-extension/popup.html
 -->
@@ -38,12 +38,16 @@
     </style>
   </head>
   <body>
-    <h3>Element Screenshot（当前标签）</h3>
+    <h3>Element Screenshot</h3>
     <label
       >CSS 选择器
       <input id="selector" type="text" placeholder="#main .card img" />
     </label>
     <button id="go">在当前标签截图</button>
+    <hr />
+    <button id="openOptions">打开配置页</button>
+    <h4>已配置选择器</h4>
+    <div id="presetList"></div>
     <div id="status"></div>
 
     <script src="popup.js"></script>
