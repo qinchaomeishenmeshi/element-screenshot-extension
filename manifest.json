@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Element Screenshot Minimal",
+  "version": "1.0",
+  "description": "Enter a CSS selector, capture the element and save PNG.",
+  "permissions": [
+    "scripting",
+    "tabs",
+    "downloads",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Element Screenshot"
+  }
+}
